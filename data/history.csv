@@ -1,0 +1,45 @@
+Nama,NIM,Mata Kuliah,Minggu,Prediksi,Probabilitas Prediksi,Model Versi,Tanggal,tugas_dikumpul,tugas_telat_kumpul,tugas_tidak_dikumpul,jumlah_quiz_diikuti,partisipasi_forum_posts,partisipasi_forum_replies,jumlah_diskusi_dibuat,kehadiran_persentase,durasi_akses_lms_jam,jumlah_materi_diakses,jumlah_akses_materi_mk,keterlambatan_pengumpulan_tugas_rata2_hari,frekuensi_login_mingguan
+Adi Nasution,11460610,Data Mining,4,Fail,0.98,Week 4,2025-12-21 19:39:11,2,2,2,2,2,2,2,2,2,2,2,2.0,2
+Bella Setiawan,11460614,Data Mining,4,Fail,0.97,Week 4,2025-12-21 19:39:11,4,4,4,4,4,4,4,4,4,4,4,4.0,4
+Budi Mahendra,11460617,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Eka Purnama,11460613,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Fajar Santoso,11460615,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Fajar Sinaga,11460608,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Fani Permana,11460604,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Gita Sitorus,11460605,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Irfan Sinaga,11460619,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Jasmine Purnama,11460606,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Maya Permana,11460609,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Mira Simanjuntak,11460603,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Omar Sitorus,11460618,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Sari Rahayu,11460601,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Sari Rahayu,11460607,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Sari Sari,11460602,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Vera Sari,11460612,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Wawan Sitorus,11460620,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Yoga Utami,11460611,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Zara Kurniawan,11460616,Data Mining,4,Fail,0.99,Week 4,2025-12-21 19:39:11,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Yoga Utami,11460611,Data Mining,4,Pass,0.82,Week 4,2025-12-21 19:40:03,4,4,1,4,4,4,4,100,20,4,3,0.0,10
+Sari Rahayu,11460601,Data Mining,4,Pass,0.63,Week 4,2025-12-21 19:40:41,4,1,4,4,4,2,2,100,20,4,4,0.0,15
+Sari Rahayu,11460601,Data Mining,8,Pass,0.57,Week 8,2025-12-21 19:41:30,5,1,5,5,5,5,5,82,20,5,5,0.0,14
+Lina Wulandari,11460109,DWBI,4,Fail,1.0,Week 4,2025-12-26 08:04:57,1,4,4,1,1,1,1,20,1,1,1,5.0,1
+Ahmad Kusuma,11460104,DWBI,4,Fail,0.96,Week 4,2025-12-26 08:06:15,1,1,1,1,1,0,111,1,0,1,1,1.0,11
+Budi Hidayat,11460108,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Galih Rahayu,11460112,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Gita Gunawan,11460102,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Indah Widiastuti,11460107,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Kartika Gunawan,11460110,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Krisna Saputra,11460115,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Lestari Nugroho,11460101,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Lestari Utami,11460111,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Lina Wulandari,11460109,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Maya Sinaga,11460105,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Mira Nugroho,11460119,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Mira Utami,11460114,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Nanda Lestari,11460118,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Nanda Sari,11460117,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Omar Mahendra,11460113,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Tono Sitorus,11460103,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Wawan Pratama,11460120,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Wawan Saputra,11460106,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
+Yoga Permana,11460116,DWBI,4,Fail,0.99,Week 4,2025-12-26 08:06:15,0,0,0,0,0,0,0,0,0,0,0,0.0,0
