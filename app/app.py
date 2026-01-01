@@ -19,6 +19,18 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
+st.markdown("""
+<style>
+section[data-testid="stSidebar"] {
+    min-width: 260px !important;
+    max-width: 260px !important;
+    transform: translateX(0px) !important;
+}
+button[kind="header"] {
+    display: none;
+}
+</style>
+""", unsafe_allow_html=True)
 
 # --- Helper Functions ---
 def load_model_and_scaler(week):
